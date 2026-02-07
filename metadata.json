@@ -1,0 +1,8 @@
+{
+  "name": "Nida' Al-Baghdad",
+  "description": "An emotionally resonant conversational AI experience featuring the voice of an 18-year-old girl from Baghdad. She speaks of pain and resilience in the Baghdadi dialect.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
